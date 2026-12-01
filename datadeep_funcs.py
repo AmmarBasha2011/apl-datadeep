@@ -941,7 +941,6 @@ DATD_FUNCS = {
     "للتكرار_خطأ": "pydantic.v1.errors.IterableError",
     "للعكس": "typing_extensions.Reversible",
     "لون_ints_إلى_رجبا": "pydantic.v1.color.ints_to_rgba",
-    "لون_اختياري": "pydantic.color.Optional",
     "لون_حلل_صف": "pydantic.v1.color.parse_tuple",
     "لون_حلل_عائم_alpha": "pydantic.v1.color.parse_float_alpha",
     "لون_حلل_لون_قيمة": "pydantic.v1.color.parse_color_value",

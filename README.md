@@ -958,7 +958,6 @@ pip install annotated_types jsonschema pydantic pydantic_core referencing rpds-p
 | `للتكرار_خطأ` | `pydantic.v1.errors.IterableError` | دالة |
 | `للعكس` | `typing_extensions.Reversible` | دالة |
 | `لون_ints_إلى_رجبا` | `pydantic.v1.color.ints_to_rgba` | دالة |
-| `لون_اختياري` | `pydantic.color.Optional` | دالة |
 | `لون_حلل_صف` | `pydantic.v1.color.parse_tuple` | دالة |
 | `لون_حلل_عائم_alpha` | `pydantic.v1.color.parse_float_alpha` | دالة |
 | `لون_حلل_لون_قيمة` | `pydantic.v1.color.parse_color_value` | دالة |
