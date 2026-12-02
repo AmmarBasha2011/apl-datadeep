@@ -1409,7 +1409,6 @@ pip install annotated_types jsonschema pydantic pydantic_core referencing rpds-p
 | `نماذج_مستعار_خيارات_حوّل_إلى_مستعار` | `pydantic.AliasChoices.convert_to_aliases` | دالة |
 | `نماذج_مستعار_مسار_ابحث_قاموس_لأجل_مسار` | `pydantic.AliasPath.search_dict_for_path` | دالة |
 | `نماذج_مستعار_مسار_حوّل_إلى_مستعار` | `pydantic.AliasPath.convert_to_aliases` | دالة |
-| `نماذج_معامل_مواصفة_له_افتراضي_2` | `typing_extensions.ParamSpec.has_default` | دالة |
 | `نماذج_مُزيّن_اختياري` | `pydantic.v1.decorator.Optional` | دالة |
 | `نماذج_مُزيّن_خريطة` | `pydantic.v1.decorator.Mapping` | دالة |
 | `نماذج_مُزيّن_للاستدعاء` | `pydantic.v1.decorator.Callable` | دالة |
