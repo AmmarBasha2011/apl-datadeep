@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة datadeep للغة APL
 
 كلمات عربية للغة APL تلف annotated_types, jsonschema, pydantic, pydantic_core, referencing, rpds, typing_extensions.
